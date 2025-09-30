@@ -1,9 +1,11 @@
 public class VariableApp {
     public static void main(String[] args) {
-        String favoriteColor = "pink";
-        int yearClass = 2025;
-        char middleName = 'C';
-        boolean havePets = true;
+
+        // declare variables
+        String favoriteColor = "pink"; // Note that String is capitalized. The variable is also contained in quotations " "
+        int yearClass = 2025; // Int is used for numbers and lowercase
+        char middleName = 'C'; // char is used for a single letter. notice there is a single quote
+        boolean havePets = true; // booleans are for true/false statements. you can only enter true or false in lowercase
         String niceMessage = "Have a nice day!";
 
         System.out.println("My favorite color is " + favoriteColor + ".");
@@ -11,6 +13,10 @@ public class VariableApp {
         System.out.println("My middle initial is " + middleName + ".");
         System.out.println("Does Coral have a pet: " + havePets);
         System.out.println(niceMessage);
+        // System.out.println() is used to "print" and show something to the user.
+        // Make sure to include "" to display literal data and keep it all in the parenthesis
+        // The plus sign is used to connect items
+        // I also went ahead and multiplied the price of the banana and orange
 
         int daysInWeek = 7;
         double coffeePrice = 4.99;
